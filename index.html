@@ -127,9 +127,15 @@ footer{color:var(--dim);font-size:13px;padding:30px 0 50px;margin-top:40px;borde
 footer a{color:var(--mute)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.sweep{display:none}}
 @media print{.bar,.seg,.ctas,button.copy,.sweep{display:none!important} body{background:#fff;color:#000} .panel{box-shadow:none}}
+
+/* phones: the bar hides "More free tools", so a slim strip above the page leads back to all tools (12-01) */
+.allt-strip{display:none}
+@media (max-width:700px){.allt-strip{display:flex;align-items:center;gap:6px;position:relative;z-index:60;padding:10px max(16px,env(safe-area-inset-left,0px));font-size:14px;font-weight:600;line-height:1.2;letter-spacing:normal;text-transform:none;color:inherit;text-decoration:none;border-bottom:1px solid color-mix(in srgb,currentColor 14%,transparent)}}}}
+@media print{.allt-strip{display:none!important}}
 </style>
 </head>
 <body>
+<a class="allt-strip" href="https://jonathangeorgegatz.github.io/tools/">← All free tools</a>
 <header class="bar"><div class="wrap">
   <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#0b120c"/><circle cx="32" cy="32" r="20" fill="none" stroke="#1f5a32" stroke-width="2"/><circle cx="32" cy="32" r="10" fill="none" stroke="#1f5a32" stroke-width="2"/><path d="M32 32 L32 2 A30 30 0 0 1 58 17 Z" fill="#4dff8a" opacity=".45"/><circle cx="46" cy="16" r="4" fill="#ffb020"/></svg>
   <b>The 1099 Radar</b><span class="pill hide-s">● runs in your own Google Sheet · this page makes no network calls</span>
