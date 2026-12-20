@@ -152,7 +152,7 @@ footer a{color:var(--mute)}
 <a class="allt-strip" href="https://jonathangeorgegatz.github.io/tools/">← All free tools</a>
 <header class="bar"><div class="wrap">
   <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#0b120c"/><circle cx="32" cy="32" r="20" fill="none" stroke="#1f5a32" stroke-width="2"/><circle cx="32" cy="32" r="10" fill="none" stroke="#1f5a32" stroke-width="2"/><path d="M32 32 L32 2 A30 30 0 0 1 58 17 Z" fill="#4dff8a" opacity=".45"/><circle cx="46" cy="16" r="4" fill="#ffb020"/></svg>
-  <b>The 1099 Radar</b><span class="pill hide-s">● runs in your own Google Sheet · this page makes no network calls</span>
+  <b>The 1099 Radar</b><span class="pill hide-s">● runs in your own Google Sheet · your data stays in your Sheet</span>
   <span class="sp"></span>
   <a class="lnk hide-s" href="https://jonathangeorgegatz.github.io/tools/" target="_blank" rel="noopener">More free tools</a>
   <button class="tbtn" id="theme" aria-label="Toggle dark mode">◐</button>
@@ -256,7 +256,7 @@ All money in integer cents. Settings (threshold, taxYear, penaltyTier, dupDays) 
   </div>
 
   <footer>
-    <div class="note">© Build It With AI — Jonathan Gatz. The tool runs entirely inside your own Google Sheet; this page makes no network calls either.</div>
+    <div class="note">© Build It With AI — Jonathan Gatz. The tool runs entirely inside your own Google Sheet; this page never sees your data either.</div>
     <div>Made on <a href="https://www.youtube.com/@jonathangatz" target="_blank" rel="noopener">Build It With AI</a> · <a href="https://jonathangeorgegatz.github.io/tools/" target="_blank" rel="noopener">all the free tools</a> · Not tax advice.</div>
   </footer>
 </main>
@@ -321,5 +321,6 @@ document.querySelectorAll("button.copy").forEach(b=>b.addEventListener("click",a
 $("theme").addEventListener("click",()=>{const d=document.documentElement;d.dataset.theme=(d.dataset.theme==="dark"||(!d.dataset.theme&&matchMedia("(prefers-color-scheme: dark)").matches))?"light":"dark";});
 })();
 </script>
+<script data-goatcounter="https://classagatz.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
